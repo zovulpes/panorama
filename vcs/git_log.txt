@@ -1,3 +1,8 @@
+﻿e0e43c2 2026-12-15 20:04:24 +0300 Zoya Matyashova KT4: integrate PostgreSQL, verify operations and add report
+2412c38 2026-12-13 23:37:17 +0300 Zoya Matyashova KT4: add PostgreSQL physical database schema
+45459e5 2026-11-24 23:27:02 +0300 Zoya Matyashova KT3: synchronize UML and report with reviewed Java code
+92ad2a6 2026-11-24 22:57:48 +0300 Zoya Matyashova KT3: polish report punctuation and peer review
+173b689 2026-11-24 22:45:56 +0300 Zoya Matyashova KT3: finalize peer review and Git history
 d29b9d3 2026-11-24 22:33:41 +0300 Zoya Matyashova KT3: fix issues found during peer review
 2419b94 2026-11-24 21:32:22 +0300 Zoya Matyashova KT3: add Java OOP implementation
 3bfbb40 2026-11-24 21:28:43 +0300 Zoya Matyashova KT3: add UML class diagram
