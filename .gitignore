@@ -1,7 +1,8 @@
-.idea/
-*.iml
-out/
-target/
-build/
-.gradle/
 *.class
+/build/
+/out/
+
+lib/*.jar
+.env
+*.log
+*.zip
